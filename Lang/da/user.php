@@ -23,9 +23,7 @@ return array(
     "transfer_ownership_desc"       => "Som den nuværende ejer af organisationen kan du ikke fjernes som manager, og kun du kan slette organisationen. Du kan overføre ejerskab af organisationen til en anden, vær opmærksom på at handlingen ikke kan fortrydes.",
     "transfer_ownership_operator"   => "Kun du som ejer af organisationen kan slette den, og du kan ikke fjernes fra den. Brug denne option for at ændre ejernes af organisationen til en anden bruger.",
     "start_typing_name"             => "Begynd at skrive et navn...",
-    "organisation_desc"             => "Hver organisation kan have <strong>managers</strong>, som kan håndtere brugere og læse og besvare andres tickets, og <strong>brugere</strong>, som kan åbne tickets, men kan ikke læse eller besvare andres tickets.",
     "organisation_operator_desc"    => "Tilføj eksisterende brugere ved at klikke på \"Tilføj Bruger\" og søg efter deres navn, vær opmærksom på at tilføjelse af en bruger vil fjerne forbindelser de har til andre organisationer.",
-    "organisation_user_desc"        => "<strong>Manager</strong> - Kan håndtere andre brugere og se &amp; besvare andre brugeres tickets.<br /><strong>Brugere</strong> - Kan kun åbne tickets på vegne af organisationen og besvare egne tickets.",
     "send_password_reset"           => "Send Password Nulstillings Link",
 
     "profile"                       => "Profil",
@@ -78,7 +76,6 @@ return array(
     "ldap_operator_desc"            => "Søg efter en operatør, eller opret en ny.",
     "ldap_server_desc"              => "Serverens hostname. Alternativt kan du specificere en fuld LDAP URI. For eksempel vil: ldaps://ldap.server:1234/ tislutte via SSL til port 1234.",
     "ldap_username"                 => "LDAP Brugernavn",
-    "ldap_username_desc"            => "Brugernavnet som operatører skal anvende for at logge ind på helpdesken (deres LDAP brugernavn.)",
     "ldap_rdn"                      => "LDAP RDN eller DN",
     "ldap_rdn_desc"                 => "Det kendetegnende navn for LDAP brugernavnet, for eksempel: cn=Sample User,ou=people,dc=example,dc=com",
     "ldap_details"                  => "LDAP Detaljer",
@@ -204,7 +201,6 @@ return array(
     "organisation_access_level"     => "Organisations Adgangs Niveau",
     "organisation_notifications"    => "Organisations Notifikationer",
     "organisation_users"            => "Organisationens Brugere",
-    "organisation_users_ticket"     => "Ovenfor er en liste med din organisations managers som vil modtage email opdateringer om denne ticket.",
 
     /*
      * 2.1.1
@@ -289,7 +285,6 @@ return array(
     /*
      * 3.4.0
      */
-    "two_fa_verify_desc"            => "Download og installer en af de følgende applikationer og scan QR koden eller indtast den hemmelige nøgle. Dette vil tilføje din 2FA konto til din enhed, og du vil herefter være istand til at se kontoen og den vil generere en 6cifret kode som du skal indtaste for at verificere og færdiggøre opsætningen. Husk at klik på verify/bekræft før koden udløber. Din server tid skal være i synk med en NTP server for at denne funktionlitet vil fungere som forventet.",
     "two_fa_successfully_enabled"   => "To-faktor autorisation (2FA) er blevet aktiveret med success.",
 
     /*
@@ -312,7 +307,6 @@ return array(
      * 4.0.0
      */
     "verify_phone_number"           => "Verificer Telefon Nummer",
-    "verify_phone_method"           => "Vælg hvilken metode du ønsker at verificere dit telefon nummer med.",
     "verify_phone_code_sent"        => "En verifikations kode er blevet sendt til dit telefonnummer, indtast venligst koden nedenfor.",
     "verify_phone_code_send_error"  => "En fejl opstod ved afsendelse af verifikationskoden. Forsøg venligst senere.",
     "verify_phone_code_error"       => "Koden kunne ikke verificeres.",
@@ -349,7 +343,6 @@ return array(
     "mark_as_verified"              => "Mark as Verified",
     "password_reset_already"        => "Du har allerede bekræftet ejerskab af denne email adresse, du kan fortsætte til login.",
     "verification_email_resent"     => "A new verification email has been sent and should arrive in a few minutes.",
-    "verified_set_password_desc"    => "Thank you for verifying ownership of your email, please enter a password below to finish your account set up.",
     "thank_you_for_verifying_email" => "Thank you for verifying ownership of your email address.",
     "organisation_domain_desc"      => "Indtast hvert domæne ejet af organisationen. Brugere som registrerer med en email adresse som tilhører et af disse domæner vil automatisk blive tilføjet til organisationen. Vi anbefaler at verificere at brugeren oprigtigt er en del af organisationen hvis de ikke har bekræftet ejerskab af deres email adresse.",
     "resend_verification_email"     => "Resend Verification Email",
@@ -417,4 +410,28 @@ return array(
     "ldap_server"                   => "LDAP Server",
     "ldap_server_hostname"          => "Hostname",
     "ldap_server_name_desc"         => "A friendly name to identify this LDAP server.",
+
+    /*
+     * 6.2.0
+     */
+    "organisation_desc"             => "Hver organisation kan have <strong>managers</strong>, som kan håndtere brugere og læse og besvare andres tickets, og <strong>brugere</strong>, som kan åbne tickets, men kan ikke læse eller besvare andres tickets.",
+    "organisation_user_desc"        => "<strong>Manager</strong> - Kan håndtere andre brugere og se &amp; besvare andre brugeres tickets.<br /><strong>Brugere</strong> - Kan kun åbne tickets på vegne af organisationen og besvare egne tickets.",
+    "organisation_users_ticket"     => "Ovenfor er en liste med din organisations managers som vil modtage email opdateringer om denne ticket.",
+    "ldap_username_desc"            => "Brugernavnet som operatører skal anvende for at logge ind på helpdesken (deres LDAP brugernavn.)",
+    "two_fa_verify_desc"            => "Download og installer en af de følgende applikationer og scan QR koden eller indtast den hemmelige nøgle. Dette vil tilføje din 2FA konto til din enhed, og du vil herefter være istand til at se kontoen og den vil generere en 6cifret kode som du skal indtaste for at verificere og færdiggøre opsætningen. Husk at klik på verify/bekræft før koden udløber. Din server tid skal være i synk med en NTP server for at denne funktionlitet vil fungere som forventet.",
+    "verify_phone_method"           => "Vælg hvilken metode du ønsker at verificere dit telefon nummer med.",
+    "verified_set_password_desc"    => "Thank you for verifying ownership of your email, please enter a password below to finish your account set up.",
+
+    "implied_by"                    => "Implied via :permissions",
+    "effective_permissions"         => "Effective Permissions",
+    "granted_count"                 => ":count of :total granted",
+    "implied_count"                 => ":count implied",
+    "filter_all"                    => "All",
+    "filter_granted"                => "Granted",
+    "filter_implied"                => "Implied",
+    "find_permission"               => "Find a permission",
+    "implied_confirm_title"         => "Enable :permission?",
+    "implied_confirm_desc"          => "This permission depends on others. Enabling it will also enable:",
+    "implied_confirm_locked"        => "These will be locked while :permission is enabled.",
+    "implied_confirm_button"        => "Enable :count permissions",
 );

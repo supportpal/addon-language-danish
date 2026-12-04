@@ -117,33 +117,21 @@ return array(
         "string"  => ":attribute skal være større end :value karakterer.",
         "array"   => ":attribute skal have mere end :value.",
     ),
-    "gte"                       => array(
-        "numeric" => ":attribute skal være større end eller lig med :value.",
-        "file"    => ":attribute skal være større end eller lig med :value kilobytes.",
-        "string"  => ":attribute skal være større end eller lig med :value karakterer.",
-        "array"   => ":attribute skal have :value eller flere.",
-    ),
     "in_array"                  => ":attribute feltet eksisterer ikke i :other.",
     "ipv4"                      => ":attribute skal være en gyldig IPv4 address.",
     "ipv6"                      => ":attribute skal være en gyldig IPv6 address.",
     "json"                      => ":attribute skal være en gyldig JSON streng.",
     "lt"                        => array(
-        "numeric" => ":attribute skal være mindre end :value.",
-        "file"    => ":attribute skal være mindre end :value kilobytes.",
-        "string"  => ":attribute skal være mindre end :value karakterer.",
-        "array"   => ":attribute skal have mindre end :value.",
-    ),
-    "lte"                       => array(
-        "numeric" => ":attribute skal være mindre end eller lig med :value.",
-        "file"    => ":attribute skal være mindre end eller lig med :value kilobytes.",
-        "string"  => ":attribute skal være mindre end eller lig med :value karakterer.",
-        "array"   => ":attribute må ikke have mere end :value.",
+        "numeric" => ":attribute skal være større end eller lig med :value.",
+        "file"    => ":attribute skal være større end eller lig med :value kilobytes.",
+        "string"  => ":attribute skal være større end eller lig med :value karakterer.",
+        "array"   => ":attribute skal have :value eller flere.",
     ),
     "mimetypes"                 => ":attribute skal være en fil af typen: :values.",
     "not_regex"                 => ":attribute format er ikke gyldigt.",
     "present"                   => ":attribute felt skal være til stede.",
     "required_unless"           => ":attribute felt er påkrævet med mindre :other er i :values.",
-    "string"                    => ":attribute skal være en streng.",
+    "string"                    => ":attribute skal være mindre end :value karakterer.",
     "timezone"                  => ":attribute skal være en gyldig zone.",
     "uploaded"                  => ":attribute gennemførte ikke upload.",
 
@@ -184,6 +172,22 @@ return array(
      * 6.1.0
      */
     'uuid'                      => 'The :attribute field must be a valid UUID.',
+
+    /*
+     * 6.2.0
+     */
+    "gte"                       => array(
+        "numeric" => ":attribute skal være mindre end :value.",
+        "file"    => ":attribute skal være mindre end :value kilobytes.",
+        "string"  => ":attribute skal være mindre end eller lig med :value karakterer.",
+        "array"   => ":attribute skal have mindre end :value.",
+    ),
+    "lte"                       => array(
+        "numeric" => ":attribute skal være mindre end eller lig med :value.",
+        "file"    => ":attribute skal være mindre end eller lig med :value kilobytes.",
+        "string"  => ":attribute skal være en streng.",
+        "array"   => ":attribute må ikke have mere end :value.",
+    ),
 
     /*
     |--------------------------------------------------------------------------

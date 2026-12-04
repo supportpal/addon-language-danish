@@ -457,4 +457,10 @@ return array(
     "is_not_one_of"             => "Is not one of",
     "copy_now_shown_once"       => "Make sure to copy it now, you won't be able to see it again.",
 
+    /*
+     * 6.2.0
+     */
+    "any_time"                  => "Any Time",
+    "clear_filters"             => "Clear Filters",
+
 );

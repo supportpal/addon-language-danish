@@ -31,7 +31,6 @@ return array(
     "pusher_internal_port_desc"        => "The port of the internal web socket server.",
     "pusher_external_host"             => "External Host",
     "pusher_external_host_desc"        => "The hostname or IP address of the web socket server that members of the public can access. Please leave blank to default to the hostname of your help desk.",
-    "pusher_external_port_desc"        => "The port of the public web socket server. Please leave blank to default to the same port as your webserver",
     "pusher_encryption_desc"           => "Enable if you've configured an SSL certificate on the web socket server.",
     "pusher_unable_to_receive_updates" => "Unable to receive real-time updates. Please check your internet connection.",
 
@@ -58,7 +57,6 @@ return array(
      * 5.4.1
      */
     "twilio_verify_sid"                => "Verification SID",
-    "twilio_number_verification_desc"  => "Optional - Enter a verification service SID to enable verification of user phone numbers. This is recommended to avoid a user entering any phone number - the <a target='_blank' href='https://www.twilio.com/verify'>Verify</a> service by Twilio is chargeable.",
     "twilio_verify_countries"          => "Verify Allowed Countries",
     "twilio_verify_countries_desc"     => "Restrict phone number verification to specific countries, to reduce costs and the risk of abuse. Phone numbers belonging to countries outside of the permitted list can be manually marked as verified by staff.",
 
@@ -76,5 +74,11 @@ return array(
      */
     "microsoft_tenant_id"               => "Tenant ID",
     "microsoft_tenant_id_desc"          => "If you are required to use a single tenant for supported account types, enter the tenant ID; otherwise, leave this field blank. The tenant ID can be found in the Microsoft Entra Identity overview.",
+
+    /*
+     * 6.2.0
+     */
+    "twilio_number_verification_desc"  => "Optional - Enter a verification service SID to enable verification of user phone numbers. This is recommended to avoid a user entering any phone number - the <a target='_blank' href='https://www.twilio.com/verify'>Verify</a> service by Twilio is chargeable.",
+    "pusher_external_port_desc"        => "The port of the public web socket server. Please leave blank to default to the same port as your webserver",
 
 );

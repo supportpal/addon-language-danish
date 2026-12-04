@@ -104,13 +104,11 @@ return array(
      * 2.0.3
      */
     "selfservice_attachment_saved"      => "Tilføjede vedhæftning ':new_value' til artikkel ID :rel.",
-    "selfservice_attachment_deleted"    => "Slettede vedhæftning ':new_value' fra til artikel ID :rel.",
     "ticket_unassigned_self"            => "Fjernede sig selv fra ticket #:rel.",
 
     /*
      * 2.1.0
      */
-    "ticket_brand_disabled_reply"       => "Besvarelse kunne ikke blive tilføjet på grund af ticket tilhører et deaktiveret brand #:rel.",
     "personal_signatures_updated"       => "Opdaterede personlig signatur.",
     "check_email_failed"                => "Fejl: Fejlede download af email fra konto :old_value: ':rel'.",
     "invalid_department_brand"          => "Fejlede at definere afdeling ':new_value' på ticket #:rel, afdelingen tilhører ikke et ticket brand.",
@@ -124,7 +122,6 @@ return array(
     "sent_email_to_operators"           => "Sendt ':extra_rel1' email til operatører.",
     "sent_ticket_email_to_operators"    => "Sendt ':extra_rel1' email til operatører på ticket #:rel.",
     "sent_email_to_operator_group"      => "Sendt ':extra_rel1' email til operatør gruppe ':new_value' på ticket #:rel.",
-    "ticket_macro_applied"              => "Makroen ':new_value' blev kørt på ticket #:rel.",
     "ticket_macro_automatic"            => "Makroen ':new_value' automatisk kørt på ticket #:rel.",
     "email_template_not_found"          => "Email skabelon ID ':new_value' ikke fundet, afbrød email afsendelse.",
     "private_conversation_started"      => "Startede en samtale med :rel.",
@@ -286,7 +283,6 @@ return array(
     "sent_feedback_email_to_operators"  => "Sent feedback received email to operators for ticket #:rel.",
     "ticket_added_cc_multiple"          => "Added :cc_emails to CC address list for ticket #:rel.",
     "timeline_ticket_added_cc_multiple" => ":user_name added CC :cc_emails",
-    "ticket_removed_cc_multiple"        => "Removed :cc_emails from CC address list for #:rel.",
     "timeline_ticket_removed_cc_multiple" => ":user_name removed CC :cc_emails",
     "ticket_assigned_operators_multiple" => "Assigned :operators to ticket #:rel.",
     "timeline_ticket_assigned_operators_multiple" => ":user_name assigned :operators",
@@ -334,7 +330,6 @@ return array(
     "timeline_ticket_closed"            => ":user_name closed the ticket",
     "timeline_ticket_inactive_closed"   => ":user_name closed due to inactivity",
     "timeline_ticket_awaiting_response" => ":user_name sent waiting for response email to user",
-    "timeline_ticket_split_from"        => ":user_name slit messages into new ticket #:new_value",
     "timeline_ticket_split_to"          => ":user_name split messages from #:old_value",
     "timeline_ticket_attachment_deleted" => ":user_name deleted attachment (:attachment_id) :attachment_name from <a href='#:message_id'>message</a>",
     "timeline_ticket_unassigned_self"   => ":user_name removed their assignment",
@@ -367,5 +362,16 @@ return array(
      * 6.1.0
      */
     "system_update_started"             => "Started system update to version :rel.",
+
+    /*
+     * 6.2.0
+     */
+    "selfservice_attachment_deleted"    => "Slettede vedhæftning ':new_value' fra til artikel ID :rel.",
+    "ticket_macro_applied"              => "Makroen ':new_value' blev kørt på ticket #:rel.",
+    "ticket_removed_cc_multiple"        => "Removed :cc_emails from CC address list for #:rel.",
+    "timeline_ticket_split_from"        => ":user_name slit messages into new ticket #:new_value",
+    "ticket_brand_disabled_reply"       => "Besvarelse kunne ikke blive tilføjet på grund af ticket tilhører et deaktiveret brand #:rel.",
+    "ticket_followup_ran"               => "Follow up scheduled by :scheduled_by ran on ticket #:rel (:count action applied).|Follow up scheduled by :scheduled_by ran on ticket #:rel (:count actions applied).",
+    "timeline_ticket_followup_ran"      => ":scheduled_by's follow up ran and applied :count action|:scheduled_by's follow up ran and applied :count actions",
 
 );

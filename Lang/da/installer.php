@@ -11,7 +11,6 @@ return array(
     "install_type"              => "Installations Type",
     "install"                   => "Ren Installation",
     "upgrade"                   => "Opgrader Eksisteredende Installation",
-    "support"                   => "Licens koden til denne installation har ikke et gyldigt support &amp; opgraderings abbonement, og den er som så ikke tilgængelig for installation af denne version af SupportPal. Venligst <a href='https://www.supportpal.com/manage/cart.php?gid=addons' target='_blank'>renew</a> din support &amp; opdaterings aftale.",
 
     // Upgrade
     "successfully_updated"      => "Tillykke, SupportPal er opgraderet med success.",
@@ -80,7 +79,6 @@ return array(
     "permission_denied"         => "Tilladelse afvist",
     "writable"                  => "Skrivbar",
     "help_php_version"          => "For assistance med installation af en ny PHP version kontakt venligst din hosting udbyder eller server administrator.",
-    "help_php_extensions"       => "PHP udvidelser er variable afhængig af din server, din vært og andre system variabler. For assistance med installation af manglende afhængigheder, kontakt venligst din hosting udbyder eller server administrator.",
     "help_php_settings"         => "For yderligere assistance, læs venligst <a target=\"_blank\" href=\"https://docs.supportpal.com/current/System+Requirements#PHPSettings\">Hjælp til PHP Indstillinger</a>.",
     "disabled_functions"        => "Deaktiverede Funktioner",
 
@@ -156,7 +154,6 @@ return array(
     "suggest_run_upgrade"       => "En opgradering er allerede igang. Kør venligst app:upgrade istedet.",
     "failed_to_download"        => "Filen blev ikke downloadet: :message",
     "backup_failed_abort"       => "Backup fejlede. Anullerer opdatering.",
-    "command_failed"            => "Kommandoen :command, fejlede med output: :message.",
     "already_latest_version"    => "Du har allerede den seneste version installeret (:version).",
     "update_not_supported"      => "Automatisk opdatering til seneste version (:version) er ikke understøttet.",
     "current_and_new_version"   => "Du kører version :current_version. Senest tilgængelige version er :new_version.",
@@ -191,7 +188,6 @@ return array(
      * 5.0.0
      */
     "mysql_client_version"      => "Klient Version >= :min (:mysqlnd_min for MySQLnd)",
-    "post_install"              => "For at systemet kan fungere korrekt skal et cron job konfigureres. Læs venligst vores <a href='https://docs.supportpal.com/current/New+Installation#PostInstallationSteps'>post-installations procedure</a> for detaljer om dette og andre anbefaledede handlinger der kan fordbedre funltionalitet og sikkerhed.",
     "help_allowed_methods"      => "Din web server skal tillade alle de nedenstående HTTP metoder. Se venligst vores <a href='https://docs.supportpal.com/current/New+Installation#PostInstallationSteps' target='_blank'>New Installation</a> dokumentation for mere information.",
 
     /*
@@ -215,5 +211,14 @@ return array(
      */
     "freetype_support"          => "FreeType Support",
     "upgrade_in_progress"       => "A system upgrade is in progress. The help desk will be unavailable until an administrator completes the upgrade. Please try again later.",
+
+    /*
+     * 6.2.0
+     */
+    "login_to_upgrade"          => "A system upgrade is pending. Administrators should log in to the operator panel to complete the upgrade.",
+    "help_php_extensions"       => "PHP udvidelser er variable afhængig af din server, din vært og andre system variabler. For assistance med installation af manglende afhængigheder, kontakt venligst din hosting udbyder eller server administrator.",
+    "command_failed"            => "Kommandoen :command, fejlede med output: :message.",
+    "support"                   => "Licens koden til denne installation har ikke et gyldigt support &amp; opgraderings abbonement, og den er som så ikke tilgængelig for installation af denne version af SupportPal. Venligst <a href='https://www.supportpal.com/manage/cart.php?gid=addons' target='_blank'>renew</a> din support &amp; opdaterings aftale.",
+    "post_install"              => "For at systemet kan fungere korrekt skal et cron job konfigureres. Læs venligst vores <a href='https://docs.supportpal.com/current/New+Installation#PostInstallationSteps'>post-installations procedure</a> for detaljer om dette og andre anbefaledede handlinger der kan fordbedre funltionalitet og sikkerhed.",
 
 );

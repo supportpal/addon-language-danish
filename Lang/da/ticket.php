@@ -116,9 +116,7 @@ return array(
     "ticket_feedback"           => "Ticket Feedback",
     "feedback_fields_error"     => "Der opstod et problem ved afhentning af feedback felterne.",
     "time_after_resolved"       => "Tid Før Feedback Formular",
-    "time_after_resolved_desc"  => "Tiden der skal gå fra en ticket er markeret som løst, til feedback formularen bliver sendt til brugeren.",
     "expires_after"             => "Udløber efter",
-    "expires_after_desc"        => "Tiden der går fra afsendelse af en feedback formular til denne udløber og ikke længere kan besvares. Vi anbefaler 7 dage men du kan indtaste 0 i alle felterne for at deaktivere feedback formular udløb.",
     "form_conditions"           => "Formular Betingelser",
     "form_conditions_desc"      => "Definerer ticket betingelser som nyligt afsluttede tickets kontolleres imod for at se om de matcher denne formular. Hvis en afsluttet ticket matcher flere formularer, vil det blive afgjort af formular prioriteten. Formular prioriteten kan modificeres ved at gå til listen med formularer og ændre rækkefølgen.",
     "form_fields"               => "Formular Felter",
@@ -148,7 +146,6 @@ return array(
     "macro"                     => "Makro|Makroer",
     "macro_condition"           => "Makro Betingelser",
     "macro_action"              => "Makro Handlinger",
-    "macro_action_desc"         => "Definer handlinger som udføres når en makro køres. Kontroller venligst at handlingerne er gyldige for den afdeling som ticketen er oprettet i, ellers vil de ikke blive udført.",
 
     "from"                      => "Fra",
     "to"                        => "Til",
@@ -172,7 +169,6 @@ return array(
     // Schedule
     "schedule"                  => "Skema|Skemaer",
     "business_hour"             => "Åbningstider",
-    "business_hour_desc"        => "Åbningstider indikerer de tider hvor der er support medarbejdere tilgængelige til besvarelse af henvendelser. Åbningstider bliver taget i betragtning når besvarelsestidspunktet for en ticket beregnes.",
 
     // Holidays
     "holiday"                   => "Ferie|Ferier",
@@ -357,7 +353,6 @@ return array(
     "not_registered_user"       => "Ikke en registreret bruger. Email kanal indstillingerne er defineret til kun at importere emails fra registrerede brugere.",
     "display_name"              => "Email Display Navn",
     "display_name_desc"         => "Optionel indstilling, definer kun for at overskrive det display navn der anvendes på udgående mails fra denne afdeling.",
-    "display_name_options"      => "De følgende Twig variabler kan anvendes:<br >{{ brand.name }} - Brand navn<br />{{ department.name }} - Afdelings Navn<br />{{ department.frontend_name }} - Viser hovedafdelingens navn, hvis ticket tilhører en under afdeling.<br />{{ operator.formatted_name }} - Operatør Navn<br /><em>Operatør navnet vil ikke altid være tilgængelig wrap den derfor i en 'not empty' kondition, eksempelvis: {% if operator is not empty %}{{ operator.formatted_name }}{% endif %}</em>",
     "attachment_rejected"       => "Vedhæftning Afvist",
     "enable_subaddresses"       => "Aktiver Sub-adresser",
     "enable_subaddresses_desc"  => "Vælg for at aktivere email sub-adressering for alle afdelinger. Dette vil skabe en unik sub-adresse for hver ticket der er sat som Reply-To adresse på alle udgående emails. Din mail server skal kunne være istand til at håndtere sub-adressering, yderligere handlinger kan være påkrævet hvis du anvender email piping for at sikre emails til disse adresser er videresendt korrekt. Aktivering af dette vil tillade dig at fjerne ticket nummeret fra emailens skabelonens emne felt.",
@@ -426,7 +421,6 @@ return array(
     "department_email"          => "Afdelingens Email",
     "select_a_department_email" => "Vælg en afdelings email...",
     "record_public_desc"        => "Aktiver for kun at lade :record være tilgængelig for dig selv.",
-    "record_group_desc"         => "Hvis du ønsker at lade :record være synlig for udvalgte operatør grouper. Efterlad tom for at gøre synlig for alle operatører.",
 
     /*
      * 2.4.0
@@ -435,13 +429,10 @@ return array(
     "macro_order_drag"          => "Træk rækkerne for at ændre sorteringen af makroerne.",
     "macro_order_processed"     => ":type makroer bliver behandlet i den rækkefølge de fremgår.",
     "macro_type"                => "Makro Type",
-    "macro_type_desc"           => "Der er tre typer makroer til rådighed. Manuelle makroer kan kun køres fra ticket visning eller overblikket. Automatiske makroer kører på uløste tickets hver time, og hook makroer kører på specificerede ticket begivenheder. Automatiske og hook makroer kan også defineres til kun at køre indenfor bestemte tidsplaner. Hvilken som helst hook makro handling vil ikke udløse andre hook makroer. Dette gøres for at undgå løkker.",
     "macro_run_at_most"         => "Kør flest",
     "macro_run_times"           => "gange", // As in '5 times'
     "macro_run_at_most_desc"    => "Begræns hvor mange gange en automatisk makro kan køre på den samme ticket, efterlad tom for at lade en makro køre et ubegrænset antal gange.",
     "macro_events_desc"         => "Vælg en eller flere begivenheder som makroer skal køre ved. Betingelserne sat nedenfor vil blive kontrolleret før en makro køresThe conditions set below will be checked before the macro runs.",
-    "macro_schedules_desc"      => "Makroen vil i udgangspunktet køre 24/7, men du kan vælge en eller flere helpdesk tidsplaner så makroen kun er aktiv indenfor disse.",
-    "macro_condition_desc"      => "Definer de betingelser der afgør hvilke tickets denne makro vil være tilgængelig for. Som standard uden betingelser vil den være gyldig for alle tickets. Mindst en betingelse skal vælges for automatiske makroer.",
     "add_remove_headers"        => "Tilføj/Fjern Headers",
     "webhook_merge_fields"      => "Flet felter kan anvendes i URL og indholds felter, <a href=\"https://docs.supportpal.com/current/Merge+Fields\">Læs mere</a>.",
     "webhook_ticket_required"   => "En ticket skal eksistere for at denne funktionelitet vil virke.",
@@ -627,5 +618,40 @@ return array(
      * 6.1.0
      */
     "change_user"               => "Change User",
+
+    /*
+     * 6.2.0
+     */
+    "macro_action_desc"         => "Definer handlinger som udføres når en makro køres. Kontroller venligst at handlingerne er gyldige for den afdeling som ticketen er oprettet i, ellers vil de ikke blive udført.",
+    "macro_type_desc"           => "Der er tre typer makroer til rådighed. Manuelle makroer kan kun køres fra ticket visning eller overblikket. Automatiske makroer kører på uløste tickets hver time, og hook makroer kører på specificerede ticket begivenheder. Automatiske og hook makroer kan også defineres til kun at køre indenfor bestemte tidsplaner. Hvilken som helst hook makro handling vil ikke udløse andre hook makroer. Dette gøres for at undgå løkker.",
+    "macro_condition_desc"      => "Definer de betingelser der afgør hvilke tickets denne makro vil være tilgængelig for. Som standard uden betingelser vil den være gyldig for alle tickets. Mindst en betingelse skal vælges for automatiske makroer.",
+    "macro_schedule_mode"       => "Active",
+    "macro_schedule_mode_always" => "Always",
+    "macro_schedule_mode_always_desc" => "Runs at all times, including holidays.",
+    "macro_schedule_mode_during" => "During Schedules",
+    "macro_schedule_mode_during_desc" => "Runs only during the business hours of at least one selected schedule, except on holidays.",
+    "macro_schedule_mode_outside" => "Outside Schedules",
+    "macro_schedule_mode_outside_desc" => "Runs only outside the business hours of every selected schedule, including holidays.",
+    "business_hour_desc"        => "Åbningstider indikerer de tider hvor der er support medarbejdere tilgængelige til besvarelse af henvendelser. Åbningstider bliver taget i betragtning når besvarelsestidspunktet for en ticket beregnes.",
+    "edit_recipients"           => "Edit Recipients",
+    "edit_recipients_subject"   => "Edit Recipients & Subject",
+    "track_ticket_desc"         => "Enter the details from your ticket email and we'll send you a link to view it.",
+    "track_send_link"           => "Email Me a Link",
+    "track_sent"                => "Check your inbox",
+    "track_sent_desc"           => "We've sent a link to :email, open it to view ticket :number.",
+    "track_link_expires"        => "The link expires at :date. Check your spam folder if it hasn't arrived.",
+    "track_resend"              => "Resend Link",
+    "track_resend_wait"         => "You can request another link in :time.",
+    "track_change_details"      => "Use a different email or ticket number",
+    "track_expired"             => "This link has expired",
+    "track_expired_desc"        => "Request a new link and we'll email it to :email for ticket :number.",
+    "track_request_link"        => "Send Me a New Link",
+    "restrict_ticket_replies"   => "Restrict Ticket Replies",
+    "restrict_ticket_replies_desc" => "Only accept email replies to an existing ticket from the ticket user, CC addresses, organisation managers and operators with access to the ticket. Emails from anyone else open a new ticket instead. If disabled, replies from any email address are accepted, and the sender and anyone they copied in are added to the ticket CC, allowing them to view the ticket and be notified about future replies.",
+    "expires_after_desc"        => "Tiden der går fra afsendelse af en feedback formular til denne udløber og ikke længere kan besvares. Vi anbefaler 7 dage men du kan indtaste 0 i alle felterne for at deaktivere feedback formular udløb.",
+    "display_name_options"      => "De følgende Twig variabler kan anvendes:<br >{{ brand.name }} - Brand navn<br />{{ department.name }} - Afdelings Navn<br />{{ department.frontend_name }} - Viser hovedafdelingens navn, hvis ticket tilhører en under afdeling.<br />{{ operator.formatted_name }} - Operatør Navn<br /><em>Operatør navnet vil ikke altid være tilgængelig wrap den derfor i en 'not empty' kondition, eksempelvis: {% if operator is not empty %}{{ operator.formatted_name }}{% endif %}</em>",
+    "time_after_resolved_desc"  => "Tiden der skal gå fra en ticket er markeret som løst, til feedback formularen bliver sendt til brugeren.",
+    "record_group_desc"         => "Hvis du ønsker at lade :record være synlig for udvalgte operatør grouper. Efterlad tom for at gøre synlig for alle operatører.",
+    "all_tickets"               => "All Tickets",
 
 );

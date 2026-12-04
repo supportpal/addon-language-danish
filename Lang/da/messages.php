@@ -175,4 +175,16 @@ return array(
      */
     "session_expired"       => "Din session er udløbet, log venligst ind igen.",
 
+    /*
+     * 6.2.0
+     */
+    "access_denied"         => "Access Denied",
+    "no_permission_for_page" => "You don't have permission to access this page or resource.",
+    "missing_permissions"   => "If you need access, ask your administrator to add the following permission to your role:|If you need access, ask your administrator to add the following permissions to your role:",
+    "missing_permissions_any" => "If you need access, ask your administrator to add one of the following permissions to your role:",
+    "missing_addon_access"  => "If you need access, ask your administrator to grant your role access to the :name :addon.",
+    "administrators_only"   => "This page is only available to administrators.",
+    "method_not_allowed"    => "Method Not Allowed",
+    "method_not_allowed_desc" => "This page doesn't support the requested action.",
+
 );

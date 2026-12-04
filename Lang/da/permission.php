@@ -20,7 +20,6 @@ return array(
 
     // User
     "operatorgroup"     => "Administrer Operatør Grupper",
-    "organisation"      => "Administrer Organisationer",
     "role"              => "Administrer Operatør Roller",
     "user_view"         => "Vis Brugere",
     "user_add"          => "Tilføj Brugere",
@@ -45,7 +44,6 @@ return array(
     "status"            => "Administrer Statuser",
     "ticket_view"       => "Vis Tickets",
     "ticket_add"        => "Åbn Tickets",
-    "ticket_edit"       => "Opdater Tickets",
     "ticketcustomfield" => "Administrer Brugerdefinerede Felter",
 
     // Self-service
@@ -143,5 +141,57 @@ return array(
      */
     "operatornotification" => "Manage Operator Notifications",
     "replytemplate"     => "Manage Own Reply Templates",
+
+    /*
+     * 6.2.0
+     */
+    "group_workspace"   => "Workspace",
+    "group_logs"        => "Logs",
+    "group_system"      => "System",
+    "group_users"       => "Manage Users",
+    "group_organisations" => "Organisations",
+    "group_operators"   => "Operators",
+    "group_tickets"     => "Manage Tickets",
+    "group_ticket_actions" => "Ticket Actions",
+    "group_messages"    => "Messages",
+    "group_content"     => "Content",
+    "group_settings"    => "Settings",
+    "ticket_brand"      => "Move Between Brands",
+    "ticket_user"       => "Update User",
+    "ticket_department" => "Update Department",
+    "ticket_status"     => "Update Status",
+    "ticket_close"      => "Close Tickets",
+    "ticket_lock"       => "Lock/Unlock Tickets",
+    "ticket_priority"   => "Update Priority",
+    "ticket_subject"    => "Update Subject",
+    "ticket_cc"         => "Update CC",
+    "ticket_assignment_add" => "Assign Operators",
+    "ticket_assignment_remove" => "Unassign Operators",
+    "ticket_tag_update" => "Update Tags",
+    "ticket_customfield" => "Edit Custom Field Values",
+    "ticket_slaplan"    => "Update SLA Plan / Due Times",
+    "ticket_merge"      => "Merge/Unmerge Tickets",
+    "ticket_link"       => "Link/Unlink Tickets",
+    "ticket_macro"      => "Run Macros",
+    "ticket_macro_desc" => "Macros can run actions that change ticket attributes, even if the operator doesn't have permission to change them otherwise.",
+    "ticket_followup"   => "Manage Follow Ups",
+    "ticket_followup_desc" => "Follow ups can run actions that change ticket attributes, even if the operator doesn't have permission to change them otherwise.",
+    "ticket_split"      => "Split Tickets",
+    "ticket_restore"    => "Restore Tickets from Trash",
+    "ticket_feedback"   => "View Feedback",
+    "ticket_reply_add"  => "Reply to Tickets",
+    "ticket_note_add"   => "Add Notes",
+    "ticket_forward_add" => "Forward Tickets",
+    "ticket_message_any_edit" => "Edit Any Message",
+    "ticket_message_own_edit" => "Edit Own Messages",
+    "ticket_message_any_remove" => "Delete Any Message",
+    "ticket_message_own_remove" => "Delete Own Messages",
+    "ticket_pin"        => "Pin/Unpin Messages",
+    "user_merge"        => "Merge Users",
+    "organisation_view" => "View Organisations",
+    "organisation_add"  => "Add Organisations",
+    "organisation_edit" => "Edit Organisations",
+    "organisation_delete" => "Delete Organisations",
+    "organisation_merge" => "Merge Organisations",
 
 );
