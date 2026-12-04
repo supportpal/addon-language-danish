@@ -170,4 +170,9 @@ return array(
      */
     "group_by"                          => "Group by",
 
+    /*
+     * 6.2.0
+     */
+    "no_reports_found"                  => "No reports found.",
+
 );

@@ -69,7 +69,6 @@ return array(
     "default_email_addr"        => "Standard Email Adresse",
     "default_email_addr_desc"   => "Email adressen der bruges i afsender feltet for størstedelen af system afsendte emails.",
     "include_operator_name"     => "Inkluder Operatør Navn",
-    "include_operator_name_desc" => "Inkluder operatørens navn i emailens 'Fra' felt for ticket besvarelser. For eksempel: Fra: Joe Bloggs (DitFirma Support)",
     "include_dept_name"         => "Inkluder navn på afdeling",
     "include_dept_name_desc"    => "Inkluder navn på afdeling i 'Fra' feltet på alle ticket relaterede emails. Bemærk at dette typisk vil kreere en ny email tråd hvis en given ticket ændrer afdeling.",
     "global_email_header"       => "Global Email Header",
@@ -177,7 +176,6 @@ return array(
     "operator_desc"             => "Andre medlemmer af ansatte kan tilføjes som operatører her, og håndtere hvilke afdelinger de er tildelt.",
     "ticket_desc"               => "Ticket oversigten indeholder en samling af alle tickets relevante for dig.",
     "ticket_toolbar"            => "Værktøjslinje",
-    "ticket_desc3"              => "Bulk handlinger kan udføres på tickets igennem værktøjslinjen.",
     "tour_complete"             => "Gennemgangen er Komplet!",
     "tour_complete_desc"        => "Tak fordi du bruger SupportPal.<br /><br />Vi foreslår at du ser kom godt igang guiden nedenfor.",
 
@@ -186,7 +184,6 @@ return array(
     "expiry"                    => "Udløb",
     "expired"                   => "Udløbet",
     "expiry_time"               => "Udløbstidspunkt",
-    "expiry_time_desc"          => "Tiden hvor ban vil udløbe, hvis en dato ikke er sat eller i fortiden, vil en tid 24 timer fra nu blive sat.",
     "permanent"                 => "Permanent",
 
     // Languages
@@ -215,7 +212,6 @@ return array(
     "debug"                     => "Debug",
     "debug_mode"                => "Debug Mode",
     "pretty_urls"               => "Pretty URLs",
-    "pretty_urls_desc"          => "Aktiverer du dette vil det fjerne index.php frm URL'er, aktiver kun only hvis du er istand til at tilgå operatørpanelet uden index.php i adressen. Deaktiver hvis du ikke ønsker mod_rewrite installeret, .htaccess filer er ikke tilladt eller er ikke konverterest til .htaccess rewrite regler der fungerer med din alternative webserver.",
 
     /*
      * 2.0.2
@@ -323,7 +319,6 @@ return array(
     "favicon_desc"              => "Favicon billedet fremgår i adressebaren og anvendes til at identificere din hjemmeside. For de bedste resultater kontroller venligst at ikonet indeholder en række af størrelser fra 32x32px til 310x310px, er kvadrate og i ICO/PNG format.",
     "view_original"             => "Vis Original",
     "download_original"         => "Download Original",
-    "consume_all"               => "Angiv alternativ en afdelings email addresse  med \"Consume All\" aktiveret.",
     "reprocess_email"           => "Genindlæs Email",
     "reprocess_email_desc"      => "Vi anbefaler at du gennemser hvad der oprindeligt blokerede emailen og foretag de nødvendige ændringer før du forsøger at genprocessere.",
     "email_blocked_desc"        => "Email fejlede afsendelse flere gange, den skal nu afsendes manuelt.",
@@ -336,10 +331,8 @@ return array(
     "export_data"               => "Eksporter Data",
     "export_data_desc"          => "Generer en downloadbar eksport af data tilhørende hver enkelt bruger.",
     "export_data_select"        => "Vælg venligst hvilken type data du vil eksportere.",
-    "export_data_scheduled"     => "Eksporten bliver nu genereret, dette kan tage et stykke tid. Vi vil sende dig en e-mail når den er tilgængelig til download.",
     "database"                  => "Database",
     "database_desc"             => "Følgende er gemt i databasen.",
-    "prune_users"               => "Inaktive bruger records kan automatisk blive beskåret. En bruger er antaget inaktiv når de ikke har logget ind eller haft aktivitet i en given tid.",
     "prune_tickets"             => "Inaktive tickets kan automatisk blive beskåret. En ticket er antaget inaktiv når den er løst og ikke har haft aktivitet i en given tid.",
     "prune_organisations"       => "Inaktive organisationer kan automatisk blive beskåret. En organisation er antaget inaktiv når den ikke har brugere linket til den og ikke har haft aktivitet i en given tid.",
     "prune_export"              => "Bruger data eksporter er gemt på filsystemet men kan optage plads, du kan fjerne eksporterede filer genereret før en given dato.",
@@ -383,7 +376,6 @@ return array(
     /*
      * 3.0.0
      */
-    "upload_unknown_error"      => "Filerne kunne ikke uploades grundet en server fejl.",
     "insert_image"              => "Indsæt Billede",
     "quote"                     => "Citat",
     "code"                      => "Kode",
@@ -439,9 +431,7 @@ return array(
     "back_to_website"           => "Tilbage til hjemmeside",
     "template"                  => "Skabelon",
     "how_can_we_help"           => "Hvordan kan vi hjælpe dig i dag?",
-    "ticket_desc2"              => "Ticket griddet kan sorteres som du ønsker og filtreres efter behov.",
     "zip_extension_required"    => "Zip PHP udvidelsen er ikke installeret. Installer den og prøv igen.",
-    "zip_file_not_downloaded"   => "Zip filen kunne ikke downloades. Verificer at du er istand til at åbne: :url",
 
     /*
      * 3.3.0
@@ -492,7 +482,6 @@ return array(
     "about_to_update_to"        => "Du er ved at opdatere til version <strong>:version</strong>. En fuld system backup vil blive taget automatisk, før opdateringen installeres.",
     "waiting_for_update_start"  => "Venter på at opdateringen begynder... Dette kan tage et par minutter.",
     "binary_paths"              => "Binære Stier",
-    "binary_paths_desc"         => "PATH miljø variablen er brugt til at finde påkrævede binære filer. Hvis en eller flere af dine binære filer ikke kan findes, kan du specificere den fulde stil til hver binære fil.",
     "cron_makesure"             => "For assistance med registering af cron job, se venligst <a target='_blank' href='https://docs.supportpal.com/current/Configuring+the+Cron'>Cron Job Hjælp</a>.",
     "cron_must_run_for_update"  => "Cron jobbet skal være kørende for at anvende denne funktion.",
     "support_expired"           => "Support og opdatering på din licens er udløbet.",
@@ -514,7 +503,6 @@ return array(
     "addons_marketplace"        => "Markedsplads",
     "addons_missing_valid_artifact" => "Tilføjelsen har ikke et gyldigt arkiv.",
     "checksum_not_matched"      => "Den downloadede fil fejlede checksum verifikation.",
-    "invalid_archive_format"    => "Artifakten bør ikke inkludere andre bibliotekter end tilføjelsen.",
     "downloading_version"       => "Downloader tilføjelse version :version til :path...",
     "extracting_addon"          => "Udpakker tilføjelsens filer...",
     "activating_addon"          => "Aktiverer tilføjelse...",
@@ -561,7 +549,6 @@ return array(
     "redirection_rule_error"    => "Server omdirigerings regler skal fjerne /index.php fra stien. Hvis ikke kan angribende parter potientielt tilgå dine filer.",
     "cron_check"                => "Cron",
     "cron_check_error"          => "Cron kører ikke.",
-    "cron_check_warning"        => "De følgende opgaver: (:tasks) er ikke blevet kørt indenfor det forventede interval.",
     "database_check"            => "Database Forbindelse",
     "disk_usage_check"          => "Ledig Disk Plads",
     "email_queue_check"         => "Udgående Email Kø",
@@ -630,7 +617,6 @@ return array(
     /*
      * 5.1.0
      */
-    "email_attempt_at_desc"     => "The email failed to send. Retrying again :time.", // :time example, "in 5 mins"
     "websockets_connection"     => "Web Sockets Connection",
     "websockets_not_running"    => "Unable to connect to web socket server.",
     "search_driver_check"       => "Search Driver",
@@ -641,7 +627,6 @@ return array(
      */
     "temporary_path"            => "Temporary Path",
     "temporary_path_desc"       => "The temporary path is used to store files during the update. The system temporary path is used by default. The path must have at least 3GB of free space.",
-    "background_jobs_desc"      => "Below are a list of background jobs that have failed recently.",
     "failed_jobs"               => "Failed Jobs",
     "horizon_dashboard"         => "Horizon Dashboard",
     "job"                       => "Job|Jobs",
@@ -684,7 +669,7 @@ return array(
     "country_list_aria_label"   => "List of countries",
     "zero_search_results"       => "No results found",
     "one_search_result"         => "1 result found",
-    "multiple_search_results"   => "\${count} results found", // ${count} is a JS variable and should not be changed.
+    "multiple_search_results"   => "${count} results found", // ${count} is a JS variable and should not be changed.
     "advanced"                  => "Advanced",
     "table"                     => "Table",
     "cell"                      => "Cell",
@@ -830,7 +815,6 @@ return array(
     /*
      * 6.0.2
      */
-    "simpleauth_key_desc"       => "Nøglen der anvendes til vores single sign on option, minimum 16 karakterer.",
 
     /*
      * 6.1.0
@@ -841,7 +825,32 @@ return array(
     "token_generate_after_create" => "The token will be generated when the API token is saved.",
     "change_token"              => "Changing the token will break any integrations using the previous token.",
     "simpleauth_key_generate"   => "Generate Key",
-    "change_simpleauth_key"     => "Changing the key will break any single sign on integrations using the previous key.",
     "view_matched_rule"         => "View matched rule",
+
+    /*
+     * 6.2.0
+     */
+    "shortcut_next_context_panel" => "Open next panel in context sidebar",
+    "shortcut_previous_context_panel" => "Open previous panel in context sidebar",
+    "shortcut_toggle_context_sidebar" => "Toggle the context sidebar",
+    "email_download_check_error" => "Repeatedly failed to connect to the following email addresses: :addresses. Open the department settings and use \":validate\" to check the credentials.",
+    "upload_rate_limited"       => "You have uploaded too many images, please try again later.",
+    "upload_files_rate_limited" => "You have uploaded too many files, please try again later.",
+    "include_operator_name_desc" => "Inkluder operatørens navn i emailens 'Fra' felt for ticket besvarelser. For eksempel: Fra: Joe Bloggs (DitFirma Support)",
+    "expiry_time_desc"          => "Tiden hvor ban vil udløbe, hvis en dato ikke er sat eller i fortiden, vil en tid 24 timer fra nu blive sat.",
+    "consume_all"               => "Angiv alternativ en afdelings email addresse  med \"Consume All\" aktiveret.",
+    "prune_users"               => "Inaktive bruger records kan automatisk blive beskåret. En bruger er antaget inaktiv når de ikke har logget ind eller haft aktivitet i en given tid.",
+    "upload_unknown_error"      => "Filerne kunne ikke uploades grundet en server fejl.",
+    "ticket_desc2"              => "Ticket griddet kan sorteres som du ønsker og filtreres efter behov.",
+    "binary_paths_desc"         => "PATH miljø variablen er brugt til at finde påkrævede binære filer. Hvis en eller flere af dine binære filer ikke kan findes, kan du specificere den fulde stil til hver binære fil.",
+    "cron_check_warning"        => "De følgende opgaver: (:tasks) er ikke blevet kørt indenfor det forventede interval.",
+    "background_jobs_desc"      => "Below are a list of background jobs that have failed recently.",
+    "ticket_desc3"              => "Bulk handlinger kan udføres på tickets igennem værktøjslinjen.",
+    "export_data_scheduled"     => "Eksporten bliver nu genereret, dette kan tage et stykke tid. Vi vil sende dig en e-mail når den er tilgængelig til download.",
+    "simpleauth_key_desc"       => "Nøglen der anvendes til vores single sign on option, minimum 16 karakterer.",
+    "change_simpleauth_key"     => "Changing the key will break any single sign on integrations using the previous key.",
+    "pretty_urls_desc"          => "Aktiverer du dette vil det fjerne index.php frm URL'er, aktiver kun only hvis du er istand til at tilgå operatørpanelet uden index.php i adressen. Deaktiver hvis du ikke ønsker mod_rewrite installeret, .htaccess filer er ikke tilladt eller er ikke konverterest til .htaccess rewrite regler der fungerer med din alternative webserver.",
+    "email_attempt_at_desc"     => "The email failed to send. Retrying again :time.", // :time example, "in 5 mins"
+    "saved_credentials_mismatch" => "The saved credentials can only be used with the saved host and username. Please enter the password, or get a new access token, to validate a different server.",
 
 );
